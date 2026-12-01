@@ -316,6 +316,7 @@ model DriverLicense {
   customerId         String?
   customer           Customer? @relation(fields: [customerId], references: [id])
   additionalDriverId String?
+  additionalDriver   AdditionalDriver? @relation(fields: [additionalDriverId], references: [id])
   number             String
   expiryAt           DateTime
   photoKey           String?
